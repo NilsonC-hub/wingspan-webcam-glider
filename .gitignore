@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.playwright-cli/
+output/
+*.log
+.env
+.env.*
+!.env.example
+arcane-hand-seal-duel/
